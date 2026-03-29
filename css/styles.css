@@ -520,7 +520,7 @@ button {
   background-color: #f4f4fd;
 }
 
-.main-section-four-header {
+.main-section-four-header, .portfolio-header {
   margin-bottom: 72px;
   text-align: center;
   text-transform: capitalize;
@@ -1400,7 +1400,7 @@ button {
 
   .project-list .item {
     flex-basis: calc((100% - 24px) / 2);
-    width: auto;
+    /* width: auto; */
   }
 
   /* Footer (tablet) — 2-col row + subscribe below */
